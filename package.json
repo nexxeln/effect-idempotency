@@ -20,6 +20,8 @@
   "files": [
     "dist",
     "README.md",
+    "PLAN.md",
+    "examples",
     "LICENSE"
   ],
   "exports": {
@@ -43,8 +45,15 @@
   },
   "scripts": {
     "test": "bun test",
+    "test:packages": "bun run scripts/test-packages.ts",
     "typecheck": "tsc --noEmit",
-    "check": "bun test && bun run typecheck"
+    "check": "bun test && bun run typecheck && bun run test:packages",
+    "build": "bun run scripts/build.ts",
+    "example:payment": "bun run build && bun run examples/payment-api.ts",
+    "example:webhook": "bun run build && bun run examples/webhook-handler.ts",
+    "example:queue": "bun run build && bun run examples/queue-consumer.ts",
+    "example:provisioning": "bun run build && bun run examples/resource-provisioning.ts",
+    "prepack": "bun run build"
   },
   "devDependencies": {
     "@types/bun": "latest",
@@ -54,5 +63,9 @@
   },
   "peerDependencies": {
     "effect": "^3.21.4 || 4.0.0-beta.90"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }

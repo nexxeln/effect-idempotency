@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "effect": "4.0.0-beta.90",
+    "effect-idempotency": "./effect-idempotency-0.1.0.tgz"
+  }
+}

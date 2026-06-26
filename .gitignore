@@ -5,6 +5,7 @@ node_modules
 out
 dist
 *.tgz
+test/fixtures/*/bun.lock
 
 # code coverage
 coverage
