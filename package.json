@@ -31,6 +31,14 @@
       "types": "./dist/v4/index.d.ts",
       "import": "./dist/v4/index.js"
     },
+    "./redis": {
+      "types": "./dist/v3/redis.d.ts",
+      "import": "./dist/v3/redis.js"
+    },
+    "./v4/redis": {
+      "types": "./dist/v4/redis.d.ts",
+      "import": "./dist/v4/redis.js"
+    },
     "./package.json": "./package.json"
   },
   "scripts": {
