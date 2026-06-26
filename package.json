@@ -27,6 +27,10 @@
       "types": "./dist/v3/index.d.ts",
       "import": "./dist/v3/index.js"
     },
+    "./v4": {
+      "types": "./dist/v4/index.d.ts",
+      "import": "./dist/v4/index.js"
+    },
     "./package.json": "./package.json"
   },
   "scripts": {
@@ -37,9 +41,10 @@
   "devDependencies": {
     "@types/bun": "latest",
     "effect": "3.21.4",
+    "effect-v4": "npm:effect@4.0.0-beta.90",
     "typescript": "^5.9.0"
   },
   "peerDependencies": {
-    "effect": "^3.21.4"
+    "effect": "^3.21.4 || 4.0.0-beta.90"
   }
 }

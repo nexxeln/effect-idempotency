@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "imports": {
+    "#effect": "effect-v4"
+  }
+}
