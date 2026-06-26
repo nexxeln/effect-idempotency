@@ -1,11 +1,45 @@
 {
   "name": "effect-idempotency",
-  "module": "index.ts",
+  "version": "0.1.0",
+  "description": "Effect-native idempotency for retryable operations",
+  "license": "MIT",
+  "keywords": [
+    "effect",
+    "idempotency",
+    "retries",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
+  "sideEffects": false,
+  "imports": {
+    "#effect": "effect"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/v3/index.d.ts",
+      "import": "./dist/v3/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "check": "bun test && bun run typecheck"
+  },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "effect": "3.21.4",
+    "typescript": "^5.9.0"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "effect": "^3.21.4"
   }
 }
